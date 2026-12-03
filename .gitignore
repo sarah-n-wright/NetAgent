@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
+# Secrets
+.env
+
+# Run outputs (traces can be large; commit summaries deliberately)
+results/*/traces/
